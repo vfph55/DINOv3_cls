@@ -1,2 +1,2 @@
 # DINOv3_cls
-single cell classification using DINOv3. 
+single cell image classification using DINOv3. 
